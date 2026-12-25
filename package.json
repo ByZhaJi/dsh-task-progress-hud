@@ -1,0 +1,53 @@
+{
+  "name": "dsh-task-progress-hud",
+  "version": "0.2.1",
+  "private": false,
+  "type": "module",
+  "description": "DeepSeek Harness 实时任务进度 HUD —— 模型用 report_progress 上报百分比，界面显示大号百分比、进度条、阶段与 todo 列表",
+  "homepage": "https://github.com/JY-OSS/dsh-task-progress-hud#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JY-OSS/dsh-task-progress-hud.git"
+  },
+  "bugs": {
+    "url": "https://github.com/JY-OSS/dsh-task-progress-hud/issues"
+  },
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-0 <0.4.0-0"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "progress",
+    "hud",
+    "task-progress"
+  ],
+  "license": "MIT",
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "author": "JY"
+}

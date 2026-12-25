@@ -1,0 +1,13 @@
+# dsh-task-progress —— bundle 挂载声明
+#
+# 让本包成为 profile 的 bundle 之一：
+#   profiles/<name>/package.json 的 dsh.profile.bundles 数组里加 "dsh-task-progress"
+#   dependencies 里加 "dsh-task-progress": "link:<插件目录>" 或直接装包
+#
+# 挂载后：
+#   host  端注册 report_progress 工具 + GET /dsh-task-progress/state
+#   client 端注册 shell.overlay 里的任务进度 HUD
+- insert:
+    - id: dsh-task-progress-hud
+      name: dsh-task-progress-hud
+      config: {}
