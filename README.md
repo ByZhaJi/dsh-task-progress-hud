@@ -1,4 +1,4 @@
-# dsh-task-progress-hud
+﻿# dsh-task-progress-hud
 
 > DeepSeek Harness 实时任务进度 HUD —— 让「任务进度」一眼可见，百分比实时跳。
 
@@ -52,7 +52,7 @@ dsh plugin add dsh-task-progress-hud
 
 ```bash
 # 1. 把本仓库放到你的插件目录
-git clone https://github.com/<you>/dsh-task-progress-hud.git ~/.dsh/plugins/dsh-task-progress-hud
+git clone https://github.com/ByZhaJi/dsh-task-progress-hud.git ~/.dsh/plugins/dsh-task-progress-hud
 
 # 2. 在 profile 的 package.json 里加上依赖与 bundle
 #    ~/.dsh/profiles/<profile>/package.json
